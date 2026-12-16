@@ -1,0 +1,101 @@
+
+/* Main page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #243447;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header styling */
+header {
+    background-color: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-bottom: 20px;
+    border: 3px solid #f0a500;
+    border-radius: 12px;
+}
+
+/* Navigation styling */
+nav {
+    background-color: #e1ebf4;
+    padding: 15px;
+    margin-bottom: 25px;
+    border: 2px solid #123b5d;
+    border-radius: 8px;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #123b5d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Section styling */
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border: 2px solid #c5d5e5;
+    border-radius: 10px;
+}
+
+/* Heading styling */
+h1, h2, h3 {
+    color: #123b5d;
+}
+
+header h1 {
+    color: white;
+}
+
+/* Class selector */
+.highlight {
+    background-color: #fff1cc;
+    padding: 12px;
+    border-left: 5px solid #f0a500;
+    margin: 15px 0;
+}
+
+/* ID selector */
+#goals {
+    border: 3px solid #f0a500;
+    background-color: #f7fbff;
+}
+
+/* Image styling */
+img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #123b5d;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+/* Footer styling */
+footer {
+    background-color: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+footer p {
+    color: white;
+}
